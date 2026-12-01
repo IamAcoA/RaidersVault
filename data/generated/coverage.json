@@ -1,5 +1,75 @@
 [
   {
+    "id": "review-journal-rj2pp4",
+    "type": "article",
+    "title": "Raiders lineman officially done for season with Achilles tear",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-01T00:07:05.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-lineman-officially-done-for-season-with-achilles-tear-3920926/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "review-journal-db1eo0",
+    "type": "article",
+    "title": "Tight end Bowers confident he’ll return for Raiders after their bye",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-11-30T23:18:45.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/tight-end-bowers-confident-hell-return-for-raiders-after-their-bye-3920907/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-1a681sg",
+    "type": "article",
+    "title": "Cody White has new home",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-11-30T22:01:16.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/147837/raiders-news-cody-white-vikings-claim",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "review-journal-1i1j35h",
+    "type": "article",
+    "title": "Raiders re-sign tackle to practice squad",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-11-30T20:45:39.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-re-sign-tackle-to-practice-squad-3920867/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-f7rcge",
+    "type": "article",
+    "title": "Raiders overcome both the Browns, rain to get much-needed 16-13 road win",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-11-30T18:00:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/147693/raiders-2026-week-12-browns-game-review",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "locked-on-raiders-1syyh7d",
+    "type": "podcast",
+    "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS vs Cleveland BROWNS RECAP, DEFENSE delivers",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-11-30T16:17:57.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
+  },
+  {
+    "id": "silver-and-black-pride-1njvzc1",
+    "type": "article",
+    "title": "Raiders News: Week 12 AFC West Roundup, all 3 other teams lose",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-11-30T15:00:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/147747/raiders-news-week-12-afc-west-roundup-all-three-teams-lose",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "locked-on-raiders-je867s",
     "type": "podcast",
     "title": "Raiders get a very important win heading into their bye week",
@@ -8,16 +78,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "review-journal-1njv0vi",
-    "type": "article",
-    "title": "How the Raiders secured their first win with Fernando Mendoza",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-11-30T06:47:50.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/how-the-raiders-secured-their-first-win-with-fernando-mendoza-3920673/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-1ao3c1h",
@@ -30,16 +90,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-1ny5jrq",
-    "type": "article",
-    "title": "Raiders cautious as Brock Bowers, Jermod McCoy sidelined vs. Browns",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-11-30T05:36:25.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-cautious-as-brock-bowers-jermod-mccoy-sidelined-vs-browns-3920666/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-lylrjx",
     "type": "article",
     "title": "Raiders-Browns: 17 things we learned",
@@ -48,16 +98,6 @@
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/146516/raiders-browns-wee-12-recap",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "review-journal-18muv0k",
-    "type": "article",
-    "title": "Raiders grades: Fernando Mendoza, defense earn high marks in win at Cleveland",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-11-30T04:43:29.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-grades-fernando-mendoza-defense-earn-high-marks-in-win-at-cleveland-3920651/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-1ebmyi0",
@@ -70,16 +110,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-1akxf9y",
-    "type": "article",
-    "title": "Fernando Mendoza earns first NFL win as Raiders edge Browns",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-11-30T04:30:35.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/fernando-mendoza-earns-first-nfl-win-as-raiders-edge-browns-3920644/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-hnv95p",
     "type": "article",
     "title": "Las Vegas Raiders discussion: Week 12 live chat during Browns game",
@@ -88,16 +118,6 @@
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-discussion/137247/raiders-browns-week-12-live-discussion",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "review-journal-1554hsn",
-    "type": "article",
-    "title": "Raiders to be without star pass catcher for Sunday night game in Cleveland",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-11-30T00:03:25.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-to-be-without-star-pass-catcher-for-sunday-night-game-in-cleveland-3920541/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-18z9gqa",
@@ -110,26 +130,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-9pf982",
-    "type": "article",
-    "title": "LIVE UPDATES: Raiders lead Browns late in 4th quarter",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-11-29T21:00:17.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/live-updates-fernando-mendoza-raiders-take-on-browns-in-primetime-sunday-matchup-3920517/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-1ajyyk8",
-    "type": "article",
-    "title": "What channel is Raiders vs. Browns? Time, TV, streaming for ‘Sunday Night Football’",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-11-29T15:15:11.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/what-channel-is-raiders-vs-browns-time-tv-streaming-for-sunday-night-football-3920452/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-p9vasw",
     "type": "article",
     "title": "Raiders News: Jackson Powers-Johnson to injured reserve amid several roster moves",
@@ -140,62 +140,12 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-tmfki",
-    "type": "article",
-    "title": "Raiders at Broncos preview: Fernando Mendoza still looking for first road win",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-11-29T14:30:33.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-at-broncos-preview-fernando-mendoza-still-looking-for-first-road-win-3920439/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-1k5pa9o",
-    "type": "article",
-    "title": "How Raiders rookie QB Fernando Mendoza mastered the ‘guitar fake’",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-11-29T14:01:04.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/how-raiders-rookie-qb-fernando-mendoza-mastered-the-guitar-fake-3920397/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-1fpbreq",
     "type": "article",
     "title": "Raiders vs. Browns: How to watch, TV schedule, streaming and more",
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-11-29T13:27:00.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/137925/raiders-vs-browns-how-watch-tv-schedule",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-11f85pp",
-    "type": "article",
-    "title": "Raiders Nation gains confidence in the team’s direction",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-11-28T21:45:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/147592/raiders-nation-gains-confidence-in-the-teams-direction",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-m90f20",
-    "type": "article",
-    "title": "Klint Kubiak, Rob Leonard get opportunity to shine under primetime lights",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-11-28T21:01:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/147328/raiders-2026-week-12-browns-rob-leonard",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-idfpz8",
-    "type": "article",
-    "title": "How have Cleveland Browns defied expectations ahead of Week 12 matchup against Las Vegas Raiders?",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-11-28T18:03:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147551/raiders-browns-week-12-preview-sunday-night-football",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
   },
@@ -510,16 +460,6 @@
     "sourceId": "locked-on-raiders"
   },
   {
-    "id": "locked-on-raiders-12zkox1",
-    "type": "podcast",
-    "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS vs New York JETS PREVIEW, Donte THORNTON JR activated off IR",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-10-30T15:49:00.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
-  },
-  {
     "id": "raiders-podcast-network-12hzgbp",
     "type": "podcast",
     "title": "Run game will be key on both sides of the ball against the Jets",
@@ -596,6 +536,66 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-10T00:00:00.000Z",
     "url": "https://omny.fm/shows/raiders-weekly/rw-week1-09092026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-1ec398j",
+    "type": "podcast",
+    "title": "Update on Upon Further Review",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-04T21:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-sendoff-09042026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-h62a0w",
+    "type": "podcast",
+    "title": "Roster deep dive ahead of Week 1",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-04T20:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-09042026-final-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-2hf3fr",
+    "type": "podcast",
+    "title": "Introducing ‘Raiders Weekly’ | Trailer",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-02T21:30:00.000Z",
+    "url": "https://omny.fm/shows/raiders-weekly/rw-trailer-jt-09022026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-q3cded",
+    "type": "podcast",
+    "title": "Instant reactions to the Raiders’ initial 53-man roster",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-30T23:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-08302026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-1ueekx6",
+    "type": "podcast",
+    "title": "Caleb Rogers upped his standard",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-26T01:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-rogers-08252026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-19wl9y1",
+    "type": "podcast",
+    "title": "‘Starts and finishes with the offensive line’: Lincoln Kennedy on training camp and preseason",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-10T23:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-lincoln-08102026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
