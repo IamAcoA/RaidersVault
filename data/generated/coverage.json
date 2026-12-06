@@ -1,5 +1,25 @@
 [
   {
+    "id": "review-journal-f1xbc7",
+    "type": "article",
+    "title": "Can the Raiders limit the hits Fernando Mendoza takes?",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-05T23:17:49.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/can-the-raiders-limit-the-hits-fernando-mendoza-takes-3923275/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-1o8ubxp",
+    "type": "article",
+    "title": "How the Raiders win the final three AFC West division games post bye",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-05T21:01:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-schedule/147942/raiders-2026-division-games-chargers",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "silver-and-black-pride-b58j8x",
     "type": "article",
     "title": "Raider Nation has a small rise in confidence during the bye week",
@@ -98,16 +118,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "silver-and-black-pride-13y6xja",
-    "type": "article",
-    "title": "Raiders Bye Week: Handing out grades to Klint Kubiak and his staff",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-03T23:48:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147930/raiders-2026-bye-week-grades-klint-kubiak",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "locked-on-raiders-d5fuzc",
@@ -586,16 +596,6 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-08-05T17:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-masses-08052026-mp3",
-    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
-    "sourceId": "raiders-podcast-network"
-  },
-  {
-    "id": "raiders-podcast-network-n7cgvf",
-    "type": "podcast",
-    "title": "‘Trying to find your top 5’: Richie Incognito on the Raiders’ O-line",
-    "publisher": "Raiders Podcast Network",
-    "publishedAt": "2026-08-05T01:00:00.000Z",
-    "url": "https://omny.fm/shows/upon-further-review-3/ufr-incognito-08042026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
