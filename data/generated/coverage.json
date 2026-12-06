@@ -1,11 +1,31 @@
 [
   {
-    "id": "review-journal-f1xbc7",
+    "id": "silver-and-black-pride-yggpio",
     "type": "article",
-    "title": "Can the Raiders limit the hits Fernando Mendoza takes?",
+    "title": "Game-day open thread",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-06T16:30:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-discussion/139998/game-day-open-thread",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-rq631w",
+    "type": "article",
+    "title": "Raiders News: Connor Heyward fined by NFL for low block",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-06T14:44:41.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148178/raiders-news-connor-heyward-fined-by-nfl-for-low-block",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "review-journal-fhon56",
+    "type": "article",
+    "title": "When do the Raiders play Sunday? When is their next game?",
     "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-05T23:17:49.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/can-the-raiders-limit-the-hits-fernando-mendoza-takes-3923275/",
+    "publishedAt": "2026-12-06T14:00:47.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/when-do-the-raiders-play-sunday-when-is-their-next-game-3923471/",
     "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
     "sourceId": "review-journal"
   },
@@ -86,26 +106,6 @@
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-12-04T18:01:00.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-roster/147624/raiders-roster-chris-williams-2026",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-16cxat",
-    "type": "article",
-    "title": "Raiders Week 12 wide receiver snap and production review",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-04T16:02:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147828/raiders-week-12-wide-receiver-snap-production-review",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1mdv94",
-    "type": "article",
-    "title": "Raiders News: ESPN moves Fernando Mendoza into their top ten rookie rankings",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-04T15:00:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148064/raiders-news-espn-moves-fernando-mendoza-into-their-top-ten-rookie-rankings",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
   },
