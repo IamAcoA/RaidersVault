@@ -1,5 +1,55 @@
 [
   {
+    "id": "silver-and-black-pride-1d9t5bc",
+    "type": "article",
+    "title": "Marcus Mariota provides spark off bench for Washington Commanders",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-07T22:25:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148216/raiders-week-13-marcus-mariota-kirk-cousins-daniel-carlson",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-u031ux",
+    "type": "article",
+    "title": "Las Vegas Raiders “just win” and they&#8217;re in baby",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-07T19:23:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-schedule/148175/las-vegas-raiders-2026-playoffs-afc-wild-card",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-1jb5n94",
+    "type": "article",
+    "title": "Raiders Week 14: Meet the Chargers",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-07T16:01:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/138169/raiders-week-14-chargers-preview",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-1aw13rd",
+    "type": "article",
+    "title": "Raiders News: Week 13 AFC West roundup, Chiefs and Broncos hold serve",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-07T15:00:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148214/raiders-news-week-13-afc-west-broncos-chargers-chiefs",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "locked-on-raiders-1ogtiue",
+    "type": "podcast",
+    "title": "Raiders are still in the playoff hunt, but their chances took a hit.",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-12-07T08:05:00.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
+  },
+  {
     "id": "silver-and-black-pride-p5j0i0",
     "type": "article",
     "title": "AFC Playoff Picture: Raiders’ Wild Card standings after Week 13 bye",
@@ -40,16 +90,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-fhon56",
-    "type": "article",
-    "title": "When do the Raiders play Sunday? When is their next game?",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-06T14:00:47.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/when-do-the-raiders-play-sunday-when-is-their-next-game-3923471/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-1o8ubxp",
     "type": "article",
     "title": "How the Raiders win the final three AFC West division games post bye",
@@ -66,46 +106,6 @@
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-12-05T20:00:00.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/148127/raider-nation-has-a-small-rise-in-confidence-during-the-bye-week",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-nlehzh",
-    "type": "article",
-    "title": "Raiders Mailbag: Why isn’t Dont’e Thornton Jr. playing?",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-05T18:06:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148074/las-vegas-raiders-mailbag-bye-week-donte-thornton",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-yddo14",
-    "type": "article",
-    "title": "Raiders News: Fernando Mendoza, Maxx Crosby show off My Cause My Cleats",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-05T15:00:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148121/raiders-news-fernando-mendoza-maxx-crosby-my-cause-my-cleats",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1wi3wks",
-    "type": "article",
-    "title": "The young Raiders that need to play and be evaluated in final 5 games",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-04T23:43:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-roster/147935/raiders-2026-youth-movement-dalton-johnson",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1ymbb8m",
-    "type": "article",
-    "title": "Silver and Black Pride’s Pick’em Competition continues during Las Vegas Raiders&#8217; bye week",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-04T22:34:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/148028/raiders-bye-week-13-nfl-picks",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
   },
@@ -420,16 +420,6 @@
     "sourceId": "locked-on-raiders"
   },
   {
-    "id": "locked-on-raiders-7k2nf5",
-    "type": "podcast",
-    "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS vs San Francisco 49ERS PREVIEW | JEANTY, MWJ, & the RUN game",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-11-05T16:13:56.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
-  },
-  {
     "id": "raiders-podcast-network-1urp4gf",
     "type": "podcast",
     "title": "Battle of the Bay rivalry reignites for Raiders-49ers Week 9 matchup",
@@ -596,6 +586,16 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-08-05T17:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-masses-08052026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-n7cgvf",
+    "type": "podcast",
+    "title": "‘Trying to find your top 5’: Richie Incognito on the Raiders’ O-line",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-05T01:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-incognito-08042026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
