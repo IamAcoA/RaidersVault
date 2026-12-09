@@ -1,5 +1,55 @@
 [
   {
+    "id": "locked-on-raiders-4u3x01",
+    "type": "podcast",
+    "title": "Raiders Chargers Tale of the tape for round 2",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-12-09T08:05:00.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
+  },
+  {
+    "id": "silver-and-black-pride-1bz64jd",
+    "type": "article",
+    "title": "Las Vegas Raiders defensive coordinator Rob Leonard vs. Los Angeles Chargers interim offensive coordinator Shane Day",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-08T22:45:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/148315/raiders-chargers-week-14-preview-rob-leonard-shane-day",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-71y4lr",
+    "type": "article",
+    "title": "Fernando Mendoza, playoff chances lead Las Vegas Raiders talk in Week 14 NFL Power Rankings",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-08T20:01:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-power-rankings/148369/raiders-week-14-nfl-power-ranking-fernando-mendoza-playoffs",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-af0ayh",
+    "type": "article",
+    "title": "Jermod McCoy, Malik Benson, 4 Las Vegas Raiders who should get more playing time after bye week",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-08T19:21:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-roster/148259/las-vegas-raiders-roster-malik-benson-jermod-mccoy-playing-time",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-cjwepm",
+    "type": "article",
+    "title": "Raiders review going down the stretch",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-08T18:08:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147897/raiders-review-after-bye-december",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "locked-on-raiders-18430fd",
     "type": "podcast",
     "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS IDENTITY, Mendoza's OROY chances + WR Room",
@@ -8,6 +58,36 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
+  },
+  {
+    "id": "silver-and-black-pride-1bucqsz",
+    "type": "article",
+    "title": "Raiders, Fernando Mendoza need to ascend together post-bye",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-08T16:03:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-roster/147876/raiders-fernando-mendoza-playoff-race",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-o32ij7",
+    "type": "article",
+    "title": "Raiders news: Ground game has to stop being stuffed",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-08T15:05:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/147907/raiders-news-ashton-jeanty-stuff-rate",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-1q2dx6h",
+    "type": "article",
+    "title": "Silver And Black Pride community year in review: The top commenters of 2026",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-08T14:03:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-discussion/148283/silver-and-black-pride-community-year-in-review-the-top-commenters-of-2026",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "locked-on-raiders-1i4bnjm",
@@ -50,16 +130,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "silver-and-black-pride-1aw13rd",
-    "type": "article",
-    "title": "Raiders News: Week 13 AFC West roundup, Chiefs and Broncos hold serve",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-07T15:00:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148214/raiders-news-week-13-afc-west-broncos-chargers-chiefs",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
     "id": "locked-on-raiders-1ogtiue",
     "type": "podcast",
     "title": "Raiders are still in the playoff hunt, but their chances took a hit.",
@@ -68,66 +138,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "silver-and-black-pride-p5j0i0",
-    "type": "article",
-    "title": "AFC Playoff Picture: Raiders’ Wild Card standings after Week 13 bye",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-07T04:21:55.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148226/afc-playoff-picture-raiders-wild-card-standings-week-13",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1yc82kt",
-    "type": "article",
-    "title": "Raiders vs. Chargers odds: Opening lines for Week 14 matchup",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-07T02:00:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/148188/raiders-vs-chargers-odds-week-14-opening-lines-point-spread-total",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-yggpio",
-    "type": "article",
-    "title": "Game-day open thread",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-06T16:30:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-discussion/139998/game-day-open-thread",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-rq631w",
-    "type": "article",
-    "title": "Raiders News: Connor Heyward fined by NFL for low block",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-06T14:44:41.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148178/raiders-news-connor-heyward-fined-by-nfl-for-low-block",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1o8ubxp",
-    "type": "article",
-    "title": "How the Raiders win the final three AFC West division games post bye",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-05T21:01:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-schedule/147942/raiders-2026-division-games-chargers",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-b58j8x",
-    "type": "article",
-    "title": "Raider Nation has a small rise in confidence during the bye week",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-05T20:00:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/148127/raider-nation-has-a-small-rise-in-confidence-during-the-bye-week",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "locked-on-raiders-loxpfb",
@@ -405,16 +415,6 @@
     "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS vs 49ers RECAP | Defensive DISASTER & O-line PROBLEMS",
     "publisher": "Locked On Raiders",
     "publishedAt": "2026-11-10T16:27:40.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "locked-on-raiders-10tp1a1",
-    "type": "podcast",
-    "title": "How and why the Raiders could end up cashing at the trade deadline",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-11-10T08:05:00.000Z",
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
