@@ -1,23 +1,73 @@
 [
   {
-    "id": "review-journal-1v6k1gl",
+    "id": "silver-and-black-pride-hhx0v3",
     "type": "article",
-    "title": "Fernando Mendoza’s ill-fitting suit provides comic relief for Raiders",
+    "title": "Raiders must take advantage of playing at home",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-10T18:05:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-schedule/148204/raider-home-games-playoff-2026",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-ji8znp",
+    "type": "article",
+    "title": "Submit your Week 14 Las Vegas Raiders mailbag questions!",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-10T17:09:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148493/las-vegas-raiders-los-angeles-chargers-week-14-mailbag",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "locked-on-raiders-wxef20",
+    "type": "podcast",
+    "title": "RAIDERS SQUAD SHOW:Las Vegas RAIDERS vs Los Angeles CHARGERS PREVIEW | BOWERS expected to be BACK",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-12-10T16:44:43.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
+  },
+  {
+    "id": "silver-and-black-pride-z6sf61",
+    "type": "article",
+    "title": "Brock Bowers’ health is key for Raiders down the stretch",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-10T16:08:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148192/raiders-brock-bowers-health-week-14",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-11xmi53",
+    "type": "article",
+    "title": "Raiders news: Keeping Fernando Mendoza upright is essential",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-10T15:01:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/147913/raiders-news-fernando-mendoza-sack",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "review-journal-1mzf98x",
+    "type": "article",
+    "title": "How Fernando Mendoza spent the bye week improving for Raiders",
     "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-10T01:19:58.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/fernando-mendozas-ill-fitting-suit-provides-comic-relief-for-raiders-3924849/",
+    "publishedAt": "2026-12-10T14:00:08.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/how-fernando-mendoza-spent-the-bye-week-improving-for-raiders-3925099/",
     "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
     "sourceId": "review-journal"
   },
   {
-    "id": "review-journal-9kmlet",
-    "type": "article",
-    "title": "Raiders expect leading receiver to play against Chargers in Week 14",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-09T23:16:23.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-expect-leading-receiver-to-play-against-chargers-in-week-14-3924804/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
+    "id": "locked-on-raiders-k7cmf2",
+    "type": "podcast",
+    "title": "New chapter of Raiders vs Chargers feat. Fernando Mendoza",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-12-10T08:05:00.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
   },
   {
     "id": "raiders-podcast-network-79ic7k",
@@ -60,16 +110,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-1x5k7gf",
-    "type": "article",
-    "title": "Raiders expand banking partnerships in $200M stadium refinancing",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-09T19:28:31.000Z",
-    "url": "https://www.reviewjournal.com/business/stadium/raiders-expand-banking-partnerships-in-200m-stadium-refinancing-3924722/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-10q8rah",
     "type": "article",
     "title": "Are the Las Vegas Raiders coach killers for the Los Angeles Chargers?",
@@ -78,16 +118,6 @@
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-rumors/148246/raiders-chargers-week-14-preview-offensive-coordinator-mike-mcdaniel-shane-day-jim-harbaugh",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "review-journal-1m5dxrd",
-    "type": "article",
-    "title": "Raiders coach, quarterback discuss Week 14 prep for Chargers",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-09T18:30:20.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-coach-quarterback-to-discuss-week-14-prep-for-chargers-3924693/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-xlko0h",
@@ -110,26 +140,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "silver-and-black-pride-76j4f",
-    "type": "article",
-    "title": "Raiders news: Treydan Stukes doing work",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-09T15:01:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/147663/raiders-news-treydan-stukes-safety-rookie",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-be8wsr",
-    "type": "article",
-    "title": "Silver and Black Pride Reacts Survey Week 14",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-09T14:59:24.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/147964/silver-and-black-pride-reacts-survey-week-14",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
     "id": "locked-on-raiders-4u3x01",
     "type": "podcast",
     "title": "Raiders Chargers Tale of the tape for round 2",
@@ -138,26 +148,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "silver-and-black-pride-1bz64jd",
-    "type": "article",
-    "title": "Las Vegas Raiders defensive coordinator Rob Leonard vs. Los Angeles Chargers interim offensive coordinator Shane Day",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-08T22:45:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/148315/raiders-chargers-week-14-preview-rob-leonard-shane-day",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-71y4lr",
-    "type": "article",
-    "title": "Fernando Mendoza, playoff chances lead Las Vegas Raiders talk in Week 14 NFL Power Rankings",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-08T20:01:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-power-rankings/148369/raiders-week-14-nfl-power-ranking-fernando-mendoza-playoffs",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "locked-on-raiders-18430fd",
@@ -440,16 +430,6 @@
     "sourceId": "locked-on-raiders"
   },
   {
-    "id": "locked-on-raiders-xyyuqg",
-    "type": "podcast",
-    "title": "It's Mendoza time as Kirk Cousins Raiders career ends",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-11-11T08:05:00.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
-  },
-  {
     "id": "raiders-podcast-network-509wjk",
     "type": "podcast",
     "title": "2026 NFL Trade Deadline marks new era of Raiders football as Fernando Mendoza named QB1",
@@ -458,16 +438,6 @@
     "url": "https://omny.fm/shows/raiders-weekly/rw-wk10-audio-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
-  },
-  {
-    "id": "locked-on-raiders-zotj6x",
-    "type": "podcast",
-    "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS vs 49ers RECAP | Defensive DISASTER & O-line PROBLEMS",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-11-10T16:27:40.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
   },
   {
     "id": "raiders-podcast-network-1urp4gf",
@@ -596,6 +566,36 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-08-30T23:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-08302026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-1ueekx6",
+    "type": "podcast",
+    "title": "Caleb Rogers upped his standard",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-26T01:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-rogers-08252026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-19wl9y1",
+    "type": "podcast",
+    "title": "‘Starts and finishes with the offensive line’: Lincoln Kennedy on training camp and preseason",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-10T23:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-lincoln-08102026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-1hlqv39",
+    "type": "podcast",
+    "title": "Dalton Johnson is a gamer",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-07T21:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-johnson-08072026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
