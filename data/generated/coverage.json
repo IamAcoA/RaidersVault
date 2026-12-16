@@ -1,5 +1,95 @@
 [
   {
+    "id": "locked-on-raiders-ps546o",
+    "type": "podcast",
+    "title": "Raiders roster moves, rookie shoutouts, and the key numbers to know",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-12-16T08:05:00.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
+  },
+  {
+    "id": "review-journal-1fiws6s",
+    "type": "article",
+    "title": "Don’t jump to conclusions about Raiders’ Mendoza after 4 starts",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-16T02:42:36.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/dont-jump-to-conclusions-about-raiders-mendoza-after-4-starters-3927563/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-74yham",
+    "type": "article",
+    "title": "Reality sets in for rebuilding Las Vegas Raiders in Week 15 NFL Power Rankings",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-15T22:38:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-power-rankings/148996/raiders-week-15-nfl-power-rankings-rebuild-offseason",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-14wx38p",
+    "type": "article",
+    "title": "Raiders add former Chiefs’ receiver to program",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-15T22:02:34.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149037/raiders-news-sign-jason-brownlee-practice-squad",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-j06qey",
+    "type": "article",
+    "title": "Las Vegas Raiders post-bye shenanigans persist",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-15T20:05:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148791/las-vegas-raiders-lose-los-angeles-chargers",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-1vcx043",
+    "type": "article",
+    "title": "Week 15: 3 things about the Broncos",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-15T18:01:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148960/raiders-broncos-week-15-preview",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "locked-on-raiders-lamwi",
+    "type": "podcast",
+    "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS EMBARRASSING 41-18 loss | DC Rob Leonard on HOT SEAT",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-12-15T16:52:39.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
+  },
+  {
+    "id": "silver-and-black-pride-1coakxc",
+    "type": "article",
+    "title": "Fernando Mendoza needs to bounce back from adversity",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-15T16:02:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148933/raiders-fernando-mendoza-quarterback-week-14",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-tdw0nf",
+    "type": "article",
+    "title": "Raiders news: Maxx Crosby still a snap monster",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-15T15:01:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148630/raiders-news-maxx-crosby-snap-leader",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "locked-on-raiders-1sjkemd",
     "type": "podcast",
     "title": "Raiders looking for practice habits to translate to Gameday",
@@ -30,16 +120,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-1suy8vl",
-    "type": "article",
-    "title": "Klint Kubiak: Goals don’t change for Raiders despite damage to playoff odds",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-14T22:05:25.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/klint-kubiak-goals-dont-change-for-raiders-despite-damage-to-playoff-odds-3927014/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-4unmig",
     "type": "article",
     "title": "Klint Kubiak blows opportunity to show Las Vegas Raiders have changed in Week 14 loss to Los Angeles Chargers",
@@ -60,36 +140,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "silver-and-black-pride-1n9lda8",
-    "type": "article",
-    "title": "Raiders Week 15: Meet the Broncos",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-14T16:08:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/138200/raiders-week-15-broncos-preview",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1jv3klp",
-    "type": "article",
-    "title": "Raiders News: Week 14 AFC West Roundup, Broncos take command of division with late-game heroics",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-14T15:00:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148862/raiders-news-week-14-afc-west-broncos-chargers-chiefs",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-ylw8a",
-    "type": "article",
-    "title": "Post-game video reaction",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-14T14:28:36.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148905/post-game-video-reaction",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
     "id": "locked-on-raiders-1j3kozz",
     "type": "podcast",
     "title": "Raiders embarrassed by the Chargers at home",
@@ -98,36 +148,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "silver-and-black-pride-q00c4e",
-    "type": "article",
-    "title": "AFC playoff picture: Raiders fall further back in Wild Card standings with loss",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-14T05:09:48.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-nfl-playoffs/148723/afc-playoff-picture-raiders-wild-card-standings-week-14",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-198dx65",
-    "type": "article",
-    "title": "Raiders vs. Broncos odds: Opening lines for Week 15 matchup",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-14T03:30:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/148720/raiders-vs-broncos-odds-week-15-opening-lines-point-spread-total",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1ktsx83",
-    "type": "article",
-    "title": "Raiders-Chargers: 15 Things we learned",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-14T01:39:20.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/147221/raiders-chargers-week-14-review",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "locked-on-raiders-9rlpf1",
@@ -405,26 +425,6 @@
     "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS vs Seattle SEAHAWKS RECAP, Fernando MENDOZA'S DEBUT",
     "publisher": "Locked On Raiders",
     "publishedAt": "2026-11-17T16:25:33.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "locked-on-raiders-wmcvft",
-    "type": "podcast",
-    "title": "Why Raiders are in a good position with Mendoza as their Franchise QB",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-11-17T08:05:00.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "locked-on-raiders-1w0q8fj",
-    "type": "podcast",
-    "title": "Reaction to the first career start of Raiders QB Fernando Mendoza",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-11-16T08:05:00.000Z",
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
