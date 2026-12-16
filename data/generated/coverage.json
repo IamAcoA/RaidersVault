@@ -1,13 +1,83 @@
 [
   {
+    "id": "silver-and-black-pride-1lcayri",
+    "type": "article",
+    "title": "Someone needs to be held accountable for the Raiders’ defense",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-16T20:07:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/148833/las-vegas-raiders-defense-needs-accountability",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-1n890ho",
+    "type": "article",
+    "title": "Raiders injury news: 2 key offensive players out of practice",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-16T19:35:21.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149118/raiders-injury-news-jack-bech-spencer-burford-conciussion-protocol",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "review-journal-1nj8pvg",
+    "type": "article",
+    "title": "Raiders coach, quarterback discuss matchup against Broncos",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-16T18:46:42.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-coach-quarterback-discuss-matchup-against-broncos-watch-live-3927791/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-pz8643",
+    "type": "article",
+    "title": "Raiders could be eliminated from playoff contention in Week 15",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-16T18:01:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149042/raiders-week-15-playoff-elimination-scenarios",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-whzf0v",
+    "type": "article",
+    "title": "Should Rob Leonard be fired?",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-16T15:31:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-discussion/149023/raiders-rob-leonard-defensive-coordinator-job-secuirty",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "locked-on-raiders-ps546o",
     "type": "podcast",
     "title": "Raiders roster moves, rookie shoutouts, and the key numbers to know",
     "publisher": "Locked On Raiders",
-    "publishedAt": "2026-12-16T08:05:00.000Z",
+    "publishedAt": "2026-12-16T15:25:00.000Z",
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
+  },
+  {
+    "id": "silver-and-black-pride-1usvjrw",
+    "type": "article",
+    "title": "Raiders news: Defense is lacking badly in this area",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-16T15:01:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148447/raiders-news-red-zone-defense-bad",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-6nty5u",
+    "type": "article",
+    "title": "Silver and Black Pride Reacts Survey",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-16T14:39:34.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/149035/silver-and-black-pride-reacts-survey",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "review-journal-1fiws6s",
@@ -70,26 +140,6 @@
     "sourceId": "locked-on-raiders"
   },
   {
-    "id": "silver-and-black-pride-1coakxc",
-    "type": "article",
-    "title": "Fernando Mendoza needs to bounce back from adversity",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-15T16:02:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148933/raiders-fernando-mendoza-quarterback-week-14",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-tdw0nf",
-    "type": "article",
-    "title": "Raiders news: Maxx Crosby still a snap monster",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-15T15:01:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148630/raiders-news-maxx-crosby-snap-leader",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
     "id": "locked-on-raiders-1sjkemd",
     "type": "podcast",
     "title": "Raiders looking for practice habits to translate to Gameday",
@@ -98,46 +148,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "silver-and-black-pride-1jgh0c1",
-    "type": "article",
-    "title": "Raiders playoff picture: Las Vegas isn’t eliminated, but they are on the verge",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-15T04:46:37.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-nfl-playoffs/148977/raiders-playoff-picture-afc-wild-card-standings-week-14",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-vt94c5",
-    "type": "article",
-    "title": "Kirk Cousins tried to give Las Vegas Raiders holiday gift in Week 14",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-14T22:44:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148898/raiders-week-14-kirk-cousins-tyree-wilson-jonah-laulu",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-4unmig",
-    "type": "article",
-    "title": "Klint Kubiak blows opportunity to show Las Vegas Raiders have changed in Week 14 loss to Los Angeles Chargers",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-14T20:08:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/148915/raiders-chargers-week-14-winners-losers-klint-kubiak",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-i4uvaq",
-    "type": "article",
-    "title": "Raiders reeling as Chargers have themselves a Day in 41-18 runaway win",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-14T18:00:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148735/raiders-2026-week-14-chargers-game-review",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "locked-on-raiders-1j3kozz",
@@ -586,16 +596,6 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-08-10T23:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-lincoln-08102026-mp3",
-    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
-    "sourceId": "raiders-podcast-network"
-  },
-  {
-    "id": "raiders-podcast-network-1hlqv39",
-    "type": "podcast",
-    "title": "Dalton Johnson is a gamer",
-    "publisher": "Raiders Podcast Network",
-    "publishedAt": "2026-08-07T21:00:00.000Z",
-    "url": "https://omny.fm/shows/upon-further-review-3/ufr-johnson-08072026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
