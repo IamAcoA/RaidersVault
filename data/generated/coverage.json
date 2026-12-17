@@ -1,5 +1,15 @@
 [
   {
+    "id": "locked-on-raiders-fgj77i",
+    "type": "podcast",
+    "title": "Raiders vs Broncos Part 2 - Week 15",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-12-17T08:05:00.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
+  },
+  {
     "id": "review-journal-1z11zhv",
     "type": "article",
     "title": "Raiders’ Fernando Mendoza wasn’t at his best, ready to respond vs. Broncos",
@@ -58,16 +68,6 @@
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149118/raiders-injury-news-jack-bech-spencer-burford-conciussion-protocol",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "review-journal-1nj8pvg",
-    "type": "article",
-    "title": "Raiders coach, quarterback discuss matchup against Broncos",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-16T18:46:42.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-coach-quarterback-discuss-matchup-against-broncos-watch-live-3927791/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-pz8643",
@@ -450,16 +450,6 @@
     "sourceId": "locked-on-raiders"
   },
   {
-    "id": "locked-on-raiders-umlfpm",
-    "type": "podcast",
-    "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS vs Seattle SEAHAWKS RECAP, Fernando MENDOZA'S DEBUT",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-11-17T16:25:33.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
-  },
-  {
     "id": "raiders-podcast-network-509wjk",
     "type": "podcast",
     "title": "2026 NFL Trade Deadline marks new era of Raiders football as Fernando Mendoza named QB1",
@@ -596,6 +586,16 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-08-30T23:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-08302026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-1ueekx6",
+    "type": "podcast",
+    "title": "Caleb Rogers upped his standard",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-26T01:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-rogers-08252026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
