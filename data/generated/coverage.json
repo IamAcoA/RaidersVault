@@ -1,5 +1,15 @@
 [
   {
+    "id": "review-journal-1g2xt3p",
+    "type": "article",
+    "title": "Raiders’ Maxx Crosby knows accountability ‘starts with me’ after tackle-less game",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-18T03:44:41.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-maxx-crosby-knows-accountability-starts-with-me-after-tackle-less-game-3928569/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
     "id": "silver-and-black-pride-g6domm",
     "type": "article",
     "title": "Time for Tonka Hemingway to prove himself in Las Vegas Raiders-Denver Broncos Week 15 key matchups",
@@ -70,16 +80,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-ur8rw4",
-    "type": "article",
-    "title": "Vanishing playoff odds not deterring Raiders from late-season push",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-17T14:00:20.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/vanishing-playoff-odds-not-deterring-raiders-from-late-season-push-3928184/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "locked-on-raiders-fgj77i",
     "type": "podcast",
     "title": "Raiders vs Broncos Part 2 - Week 15",
@@ -88,16 +88,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "review-journal-1z11zhv",
-    "type": "article",
-    "title": "Raiders’ Fernando Mendoza wasn’t at his best, ready to respond vs. Broncos",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-17T01:33:18.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-fernando-mendoza-wasnt-at-his-best-ready-to-respond-vs-broncos-3928007/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "raiders-podcast-network-c8qnjh",
@@ -596,6 +586,16 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-08-26T01:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-rogers-08252026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-19wl9y1",
+    "type": "podcast",
+    "title": "‘Starts and finishes with the offensive line’: Lincoln Kennedy on training camp and preseason",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-10T23:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-lincoln-08102026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
