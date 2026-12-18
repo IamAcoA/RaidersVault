@@ -1,5 +1,15 @@
 [
   {
+    "id": "locked-on-raiders-fm2o82",
+    "type": "podcast",
+    "title": "Raiders to do list to upset the Broncos",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-12-18T08:05:00.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
+  },
+  {
     "id": "review-journal-1g2xt3p",
     "type": "article",
     "title": "Raiders’ Maxx Crosby knows accountability ‘starts with me’ after tackle-less game",
@@ -8,6 +18,16 @@
     "url": "https://www.reviewjournal.com/sports/raiders/raiders-maxx-crosby-knows-accountability-starts-with-me-after-tackle-less-game-3928569/",
     "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
     "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-1op4nno",
+    "type": "article",
+    "title": "How Klint Kubiak, John Spytek pivot from painful lessons this season key",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-17T22:45:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/149079/raiders-2026-week-14-correcting-mistakes-klint-kubiak",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "silver-and-black-pride-g6domm",
@@ -126,16 +146,6 @@
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-12-16T19:35:21.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149118/raiders-injury-news-jack-bech-spencer-burford-conciussion-protocol",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-pz8643",
-    "type": "article",
-    "title": "Raiders could be eliminated from playoff contention in Week 15",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-16T18:01:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149042/raiders-week-15-playoff-elimination-scenarios",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
   },
@@ -425,16 +435,6 @@
     "title": "RAIDERS SQUAD SHOW: Las Vegas RAIDERS @ Denver BRONCOS PREVIEW | Raiders head to PRIMETIME",
     "publisher": "Locked On Raiders",
     "publishedAt": "2026-11-19T16:27:07.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "locked-on-raiders-109px8f",
-    "type": "podcast",
-    "title": "Fernando Mendoza welcome to Raiders vs Broncos Round 1",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-11-19T08:05:00.000Z",
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
