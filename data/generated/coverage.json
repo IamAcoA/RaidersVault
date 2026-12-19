@@ -1,5 +1,45 @@
 [
   {
+    "id": "silver-and-black-pride-1kipqvi",
+    "type": "article",
+    "title": "Beating good teams elusive for Raiders, can that change against Broncos?",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-19T21:01:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149097/raiders-2026-week-15-broncos-fernando-mendoza",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-14264jh",
+    "type": "article",
+    "title": "Raider Nation has a significant drop in confidence",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-19T20:30:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/149409/raider-nation-has-a-significant-drop-in-confidence",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-1jtbfl3",
+    "type": "article",
+    "title": "Tyler Linderbaum is back to form after a rough start",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-19T19:31:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149259/raiders-tyler-linderbaum-center-playing-well",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-f1rxqr",
+    "type": "article",
+    "title": "Raiders Mailbag: Should general manager John Spytek be on hot seat this offseason?",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-19T18:02:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149321/las-vegas-raiders-mailbag-john-spytek-hot-seat",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "silver-and-black-pride-15c62a0",
     "type": "article",
     "title": "Raiders-Broncos predictions",
@@ -86,56 +126,6 @@
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-12-18T20:03:00.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149165/raiders-klint-kubiak-offensive-struggles",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "review-journal-1xvkit3",
-    "type": "article",
-    "title": "NFL betting trends: Broncos on a run vs. Raiders",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-18T18:52:06.000Z",
-    "url": "https://www.reviewjournal.com/sports/betting/nfl-betting-trends-broncos-on-a-run-vs-raiders-3928810/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "silver-and-black-pride-s87u84",
-    "type": "article",
-    "title": "Raiders Week 14 wide receiver snap and production review",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-18T18:01:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148954/raiders-week-14-wide-receiver-snap-production-review",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-9jntab",
-    "type": "article",
-    "title": "Raiders’ Week 15 rooting interest guide",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-18T17:02:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-nfl-playoffs/149012/raiders-week-15-playoff-picture",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-85fir3",
-    "type": "article",
-    "title": "Raiders-Broncos Week 15: 5 things to watch",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-18T16:01:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148815/raiders-broncos-week-15-rpreview",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1uaax1l",
-    "type": "article",
-    "title": "Raiders News: OC Andrew Janocko loves Fernando Mendoza’s toughness",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-18T15:16:11.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149307/raiders-news-oc-andrew-janocko-loves-fernando-mendozas-toughness",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
   },
@@ -596,6 +586,16 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-02T21:30:00.000Z",
     "url": "https://omny.fm/shows/raiders-weekly/rw-trailer-jt-09022026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-q3cded",
+    "type": "podcast",
+    "title": "Instant reactions to the Raiders’ initial 53-man roster",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-30T23:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-08302026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
