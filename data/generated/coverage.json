@@ -110,16 +110,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-5gi2m9",
-    "type": "article",
-    "title": "Raiders-Broncos predictions: Can Las Vegas stay alive in playoff race?",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-18T17:05:02.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-broncos-predictions-can-las-vegas-stay-alive-in-playoff-race-3928763/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-9jntab",
     "type": "article",
     "title": "Raiders’ Week 15 rooting interest guide",
@@ -138,16 +128,6 @@
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148815/raiders-broncos-week-15-rpreview",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "review-journal-tn6ax1",
-    "type": "article",
-    "title": "Broncos prepare for another look at Fernando Mendoza in Raiders rematch",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-18T15:39:40.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/broncos-prepare-for-another-look-at-fernando-mendoza-in-raiders-rematch-3928725/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-1uaax1l",
@@ -596,6 +576,26 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-10T00:00:00.000Z",
     "url": "https://omny.fm/shows/raiders-weekly/rw-week1-09092026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-1ec398j",
+    "type": "podcast",
+    "title": "Update on Upon Further Review",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-04T21:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-sendoff-09042026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-h62a0w",
+    "type": "podcast",
+    "title": "Roster deep dive ahead of Week 1",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-04T20:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-09042026-final-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
