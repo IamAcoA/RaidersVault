@@ -1,5 +1,45 @@
 [
   {
+    "id": "review-journal-1uw55uu",
+    "type": "article",
+    "title": "‘Invaluable’ Jeremy Chinn has hardly missed a snap for the Raiders",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-19T00:45:17.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/invaluable-jeremy-chinn-has-hardly-missed-a-snap-for-the-raiders-3928929/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-6fuzja",
+    "type": "article",
+    "title": "Las Vegas Raiders-Denver Broncos FEED Topic: Can Ashton Jeanty, Mike Washington Jr. have success again?",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-19T00:33:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149227/raiders-broncos-week-15-preview-ashton-jeanty-mike-washington",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "review-journal-85b343",
+    "type": "article",
+    "title": "Young Raiders WRs could see bigger role with starter questionable vs. Broncos",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-18T23:29:43.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/young-raiders-wrs-could-see-bigger-role-with-starter-questionable-vs-broncos-3928902/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-cfywev",
+    "type": "article",
+    "title": "Raiders Week 15: The Broncos that pose the biggest threats",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-18T22:45:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/149084/raiders-2026-week-15-broncos-preview",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "silver-and-black-pride-ox45te",
     "type": "article",
     "title": "NFL predictions: Las Vegas Raiders in spoiler mode for Week 15 vs. Denver Broncos",
@@ -120,26 +160,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-x36dnw",
-    "type": "article",
-    "title": "Graney: Raiders icon deserves to be in Pro Football Hall of Fame",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-18T14:02:28.000Z",
-    "url": "https://www.reviewjournal.com/sports/sports-columns/ed-graney/graney-raiders-icon-deserves-to-be-in-pro-football-hall-of-fame-3928682/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-1jl3kh2",
-    "type": "article",
-    "title": "Caleb Rogers stays ready if Raiders need him as a starting O-lineman",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-18T14:01:41.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/caleb-rogers-stays-ready-if-raiders-need-him-as-a-starting-o-lineman-3928666/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "locked-on-raiders-fm2o82",
     "type": "podcast",
     "title": "Raiders to do list to upset the Broncos",
@@ -156,26 +176,6 @@
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-12-17T22:45:00.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/149079/raiders-2026-week-14-correcting-mistakes-klint-kubiak",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-g6domm",
-    "type": "article",
-    "title": "Time for Tonka Hemingway to prove himself in Las Vegas Raiders-Denver Broncos Week 15 key matchups",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-17T20:09:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149112/raiders-broncos-week-15-key-matchups-tonka-hemingway-quinn-meinerz",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1xm6zli",
-    "type": "article",
-    "title": "Raiders injury news: 2 key offensive players return but 1 misses practice on Thursday",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-17T19:39:13.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-injuries/149250/raiders-injury-news-week-15-broncos-jack-bech-spencer-burford-trey-zuhn",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
   },
