@@ -1,5 +1,25 @@
 [
   {
+    "id": "silver-and-black-pride-15c62a0",
+    "type": "article",
+    "title": "Raiders-Broncos predictions",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-19T15:01:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148923/raiders-broncos-predictions-week-15",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "review-journal-j87o3i",
+    "type": "article",
+    "title": "Diagnosing the defense: Where did Rob Leonard’s vision for Raiders go wrong?",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-19T14:00:51.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/diagnosing-the-defense-where-did-rob-leonards-vision-for-raiders-go-wrong-3929106/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
     "id": "review-journal-1uw55uu",
     "type": "article",
     "title": "‘Invaluable’ Jeremy Chinn has hardly missed a snap for the Raiders",
@@ -80,26 +100,6 @@
     "sourceId": "review-journal"
   },
   {
-    "id": "review-journal-196d6g1",
-    "type": "article",
-    "title": "Allegiant Stadium’s big 2026: 1.4M fans, $2.29B impact",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-18T18:37:27.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/allegiant-stadiums-big-2026-1-4m-fans-2-29b-impact-3928796/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-1ve2d20",
-    "type": "article",
-    "title": "College Football Playoff, bowl game trends, predictions: Longhorns, Red Raiders have edges",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-18T18:27:40.000Z",
-    "url": "https://www.reviewjournal.com/sports/betting/college-football-playoff-bowl-game-trends-predictions-longhorns-red-raiders-have-edges-3928791/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-s87u84",
     "type": "article",
     "title": "Raiders Week 14 wide receiver snap and production review",
@@ -148,16 +148,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "silver-and-black-pride-1op4nno",
-    "type": "article",
-    "title": "How Klint Kubiak, John Spytek pivot from painful lessons this season key",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-17T22:45:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/149079/raiders-2026-week-14-correcting-mistakes-klint-kubiak",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "locked-on-raiders-1952jfc",
@@ -596,6 +586,16 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-04T20:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-09042026-final-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-2hf3fr",
+    "type": "podcast",
+    "title": "Introducing ‘Raiders Weekly’ | Trailer",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-02T21:30:00.000Z",
+    "url": "https://omny.fm/shows/raiders-weekly/rw-trailer-jt-09022026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
