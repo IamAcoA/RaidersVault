@@ -1,5 +1,35 @@
 [
   {
+    "id": "silver-and-black-pride-626afe",
+    "type": "article",
+    "title": "Las Vegas Raiders discussion: Week 15 live chat during Broncos game",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-20T20:36:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-discussion/137253/raiders-broncos-week-15-live-discussion",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-g72gxa",
+    "type": "article",
+    "title": "Raiders-Broncos Week 15 inactives: Jack Bech is out",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-20T20:06:08.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149345/raiders-broncos-week-15-inactives",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "review-journal-1m0a8hu",
+    "type": "article",
+    "title": "Raiders to be without starting receiver, but reliable safety will play",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-20T20:06:02.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-to-be-without-starting-receiver-but-reliable-safety-will-play-3929358/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
     "id": "review-journal-1jicjy4",
     "type": "article",
     "title": "LIVE UPDATES: Raiders playing for pride, host Broncos at Allegiant Stadium",
@@ -116,26 +146,6 @@
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-12-19T15:01:00.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/148923/raiders-broncos-predictions-week-15",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-6fuzja",
-    "type": "article",
-    "title": "Las Vegas Raiders-Denver Broncos FEED Topic: Can Ashton Jeanty, Mike Washington Jr. have success again?",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-19T00:33:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149227/raiders-broncos-week-15-preview-ashton-jeanty-mike-washington",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-cfywev",
-    "type": "article",
-    "title": "Raiders Week 15: The Broncos that pose the biggest threats",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-18T22:45:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/149084/raiders-2026-week-15-broncos-preview",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
   },
@@ -586,16 +596,6 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-04T20:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-09042026-final-mp3",
-    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
-    "sourceId": "raiders-podcast-network"
-  },
-  {
-    "id": "raiders-podcast-network-2hf3fr",
-    "type": "podcast",
-    "title": "Introducing ‘Raiders Weekly’ | Trailer",
-    "publisher": "Raiders Podcast Network",
-    "publishedAt": "2026-09-02T21:30:00.000Z",
-    "url": "https://omny.fm/shows/raiders-weekly/rw-trailer-jt-09022026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
