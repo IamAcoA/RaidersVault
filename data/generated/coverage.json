@@ -1,5 +1,55 @@
 [
   {
+    "id": "review-journal-1jicjy4",
+    "type": "article",
+    "title": "LIVE UPDATES: Raiders playing for pride, host Broncos at Allegiant Stadium",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-20T17:00:15.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/live-updates-raiders-playing-for-pride-host-broncos-at-allegiant-stadium-3929349/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "review-journal-lslj00",
+    "type": "article",
+    "title": "What channel is Raiders vs. Broncos: TV channel, streaming, kickoff time for Week 15 matchup",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-20T16:37:14.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/what-channel-is-raiders-vs-broncos-tv-channel-streaming-kickoff-time-for-week-15-matchup-3929343/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-1h4bkri",
+    "type": "article",
+    "title": "Raiders vs. Broncos: How to watch, TV schedule, streaming and more",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-20T15:54:13.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/137934/raiders-vs-broncos-how-watch-tv-schedule",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-ct7zqb",
+    "type": "article",
+    "title": "Raiders news: Raiders elevate WR Devin Thompkins from the practice squad",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-20T15:00:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149423/raiders-news-raiders-elevate-wr-devin-thompkins-from-the-practice-squad",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "review-journal-y93k6p",
+    "type": "article",
+    "title": "Raiders vs. Broncos preview: Clinging to playoff hopes as division rival comes to town",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-20T14:00:20.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-vs-broncos-preview-clinging-to-playoff-hopes-as-division-rival-comes-to-town-3929318/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
     "id": "review-journal-1j7fcw",
     "type": "article",
     "title": "Hill: Raiders’ botched onside kick was more difficult play than it appeared",
@@ -70,16 +120,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-j87o3i",
-    "type": "article",
-    "title": "Diagnosing the defense: Where did Rob Leonard’s vision for Raiders go wrong?",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-19T14:00:51.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/diagnosing-the-defense-where-did-rob-leonards-vision-for-raiders-go-wrong-3929106/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-6fuzja",
     "type": "article",
     "title": "Las Vegas Raiders-Denver Broncos FEED Topic: Can Ashton Jeanty, Mike Washington Jr. have success again?",
@@ -96,26 +136,6 @@
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-12-18T22:45:00.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/149084/raiders-2026-week-15-broncos-preview",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-ox45te",
-    "type": "article",
-    "title": "NFL predictions: Las Vegas Raiders in spoiler mode for Week 15 vs. Denver Broncos",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-18T21:42:44.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/149248/raiders-vs-broncos-predictions-week-15-picks",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1b4zfb4",
-    "type": "article",
-    "title": "Raiders injury news: 4 players are questionable to play Denver",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-18T20:37:39.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149333/raiders-injury-news-4-playersquestionabledenver-week-15",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
   },
@@ -576,26 +596,6 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-02T21:30:00.000Z",
     "url": "https://omny.fm/shows/raiders-weekly/rw-trailer-jt-09022026-mp3",
-    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
-    "sourceId": "raiders-podcast-network"
-  },
-  {
-    "id": "raiders-podcast-network-q3cded",
-    "type": "podcast",
-    "title": "Instant reactions to the Raiders’ initial 53-man roster",
-    "publisher": "Raiders Podcast Network",
-    "publishedAt": "2026-08-30T23:00:00.000Z",
-    "url": "https://omny.fm/shows/upon-further-review-3/ufr-08302026-mp3",
-    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
-    "sourceId": "raiders-podcast-network"
-  },
-  {
-    "id": "raiders-podcast-network-1ueekx6",
-    "type": "podcast",
-    "title": "Caleb Rogers upped his standard",
-    "publisher": "Raiders Podcast Network",
-    "publishedAt": "2026-08-26T01:00:00.000Z",
-    "url": "https://omny.fm/shows/upon-further-review-3/ufr-rogers-08252026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
