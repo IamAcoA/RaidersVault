@@ -1,5 +1,35 @@
 [
   {
+    "id": "locked-on-raiders-p67331",
+    "type": "podcast",
+    "title": "After 15 weeks the Raiders are now officially eliminated",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-12-22T08:05:00.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
+  },
+  {
+    "id": "review-journal-15yfs6u",
+    "type": "article",
+    "title": "Raiders eliminated from playoff contention as Patriots upset Chiefs",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-22T04:52:53.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-eliminated-from-playoffs-as-patriots-upset-chiefs-3930029/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-1u75b0k",
+    "type": "article",
+    "title": "Patriots-Chiefs game affects playoffs picture: Discuss here",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-22T00:14:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-discussion/148965/patriots-chiefs-open-thread",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "review-journal-axitou",
     "type": "article",
     "title": "Raiders’ Klint Kubiak: Fernando Mendoza ‘solid’ with late-game room to grow",
@@ -8,6 +38,16 @@
     "url": "https://www.reviewjournal.com/sports/raiders/klint-kubiak-fernando-mendoza-solid-with-late-game-room-to-grow-as-raiders-qb-3929933/",
     "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
     "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-1qu6u2w",
+    "type": "article",
+    "title": "Kirk Cousins can’t handle pressure on Sunday Night Football",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-21T22:23:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149593/raiders-week-15-kirk-cousins-trevon-moehrig-josh-jacobs",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "review-journal-h57awb",
@@ -20,6 +60,26 @@
     "sourceId": "review-journal"
   },
   {
+    "id": "silver-and-black-pride-3url7r",
+    "type": "article",
+    "title": "Jermod McCoy, Fernando Mendoza, Las Vegas Raiders rookies provide silver lining in Week 15 loss to Denver Broncos",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-21T20:09:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149637/raiders-broncos-week-15-winners-losers-jermod-mccoy-fernando-mendoza-rookies",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-1l7w5tv",
+    "type": "article",
+    "title": "Maxx Crosby injury update",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-21T19:15:46.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149497/raiders-news-maxx-crosby-shoulder-injury",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "review-journal-te7ryq",
     "type": "article",
     "title": "Raiders face elimination by ‘Monday Night Football’ result",
@@ -28,6 +88,16 @@
     "url": "https://www.reviewjournal.com/sports/raiders/raiders-face-elimination-by-monday-night-football-result-3929880/",
     "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
     "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-urm6vh",
+    "type": "article",
+    "title": "Raiders’ inability to close out games haunts them in 31-30 loss to Broncos",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-21T18:00:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/149518/raiders-2026-week-15-broncos-game-review",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "silver-and-black-pride-2enbb3",
@@ -60,16 +130,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-bxh5cs",
-    "type": "article",
-    "title": "Raiders have best rushing game but ‘left a lot out there’ in loss to Broncos",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-21T14:04:29.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-have-best-rushing-game-but-left-a-lot-out-there-in-loss-to-broncos-3929759/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "locked-on-raiders-tlkw03",
     "type": "podcast",
     "title": "Raiders fought hard but fell short to the Broncos",
@@ -96,56 +156,6 @@
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-12-21T02:41:00.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149536/afc-playoff-picture-raiders-wild-card-standings-week-15",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-ko7eok",
-    "type": "article",
-    "title": "Raiders-Broncos: 19 Things we learned",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-21T01:53:39.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/147843/raiders-broncos-week-15-recap",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1riaum1",
-    "type": "article",
-    "title": "Typical Denver comeback spoils fun Raiders’ performance",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-21T00:40:56.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/147845/las-vegas-raiders-denver-broncos-live-updates-week-15",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-rm2xni",
-    "type": "article",
-    "title": "Maxx Crosby has shoulder injury, but returns",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-20T23:56:26.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149497/raiders-news-maxx-crosby-shoulder-injury",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-626afe",
-    "type": "article",
-    "title": "Las Vegas Raiders discussion: Week 15 live chat during Broncos game",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-20T20:36:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-discussion/137253/raiders-broncos-week-15-live-discussion",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-g72gxa",
-    "type": "article",
-    "title": "Raiders-Broncos Week 15 inactives: Jack Bech is out",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-20T20:06:08.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149345/raiders-broncos-week-15-inactives",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
   },
@@ -445,16 +455,6 @@
     "title": "Raiders lose to the Broncos, but learned a lot about the future of the team",
     "publisher": "Locked On Raiders",
     "publishedAt": "2026-11-23T08:05:00.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "locked-on-raiders-k3g0aw",
-    "type": "podcast",
-    "title": "What to look for from Fernando Mendoza and the Raiders vs Denver",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-11-20T08:05:00.000Z",
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
