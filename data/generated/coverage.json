@@ -1,5 +1,45 @@
 [
   {
+    "id": "review-journal-axitou",
+    "type": "article",
+    "title": "Raiders’ Klint Kubiak: Fernando Mendoza ‘solid’ with late-game room to grow",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-21T22:44:19.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/klint-kubiak-fernando-mendoza-solid-with-late-game-room-to-grow-as-raiders-qb-3929933/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "review-journal-h57awb",
+    "type": "article",
+    "title": "Raiders’ Klint Kubiak regrets playing Maxx Crosby through shoulder injury",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-21T21:22:41.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-klint-kubiak-regrets-playing-maxx-crosby-through-shoulder-injury-3929919/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "review-journal-te7ryq",
+    "type": "article",
+    "title": "Raiders face elimination by ‘Monday Night Football’ result",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-21T18:42:30.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-face-elimination-by-monday-night-football-result-3929880/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-2enbb3",
+    "type": "article",
+    "title": "Raiders Week 16: Meet the Titans",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-21T16:01:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/138269/raiders-week-16-titans-preview",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "silver-and-black-pride-o8ddcu",
     "type": "article",
     "title": "Raiders News: Week 15 AFC West roundup, Chargers get brought back to reality",
@@ -40,46 +80,6 @@
     "sourceId": "locked-on-raiders"
   },
   {
-    "id": "review-journal-8xwdjp",
-    "type": "article",
-    "title": "Vegas Sports Sunday: Broncos edge Raiders",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-21T04:26:40.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/vegas-sports-sunday-broncos-edge-raiders-3929530/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-1upjil0",
-    "type": "article",
-    "title": "Raiders star finishes game vs. Broncos despite shoulder injury, status uncertain",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-21T04:09:12.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-star-finishes-game-vs-broncos-despite-shoulder-injury-status-uncertain-3929518/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-1p4u03b",
-    "type": "article",
-    "title": "‘Hard not to fangirl’: Raiders rave about Fernando Mendoza’s ‘miracle’ TD run",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-21T03:32:39.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/hard-not-to-fangirl-raiders-rave-about-fernando-mendozas-miracle-td-run-3929508/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-1e5z7si",
-    "type": "article",
-    "title": "Raiders doomed by flat 4th quarter as Broncos muster more one-score magic",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-21T03:03:27.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-doomed-by-flat-4th-quarter-as-broncos-muster-more-one-score-magic-3929498/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-141toix",
     "type": "article",
     "title": "Raiders vs. Titans odds: Opening lines for Week 16 matchup",
@@ -108,16 +108,6 @@
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/147843/raiders-broncos-week-15-recap",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "review-journal-19u6cr7",
-    "type": "article",
-    "title": "Raiders grades: Strong effort by Mendoza, offense not enough in dramatic loss to Denver",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-21T00:59:42.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-grades-strong-effort-by-mendoza-offense-not-enough-in-dramatic-loss-to-denver-3929462/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-1riaum1",
@@ -156,16 +146,6 @@
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-12-20T20:06:08.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149345/raiders-broncos-week-15-inactives",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1h4bkri",
-    "type": "article",
-    "title": "Raiders vs. Broncos: How to watch, TV schedule, streaming and more",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-20T15:54:13.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/137934/raiders-vs-broncos-how-watch-tv-schedule",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
   },
@@ -596,6 +576,26 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-04T21:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-sendoff-09042026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-h62a0w",
+    "type": "podcast",
+    "title": "Roster deep dive ahead of Week 1",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-04T20:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-09042026-final-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-2hf3fr",
+    "type": "podcast",
+    "title": "Introducing ‘Raiders Weekly’ | Trailer",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-02T21:30:00.000Z",
+    "url": "https://omny.fm/shows/raiders-weekly/rw-trailer-jt-09022026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
