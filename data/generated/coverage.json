@@ -1,5 +1,25 @@
 [
   {
+    "id": "review-journal-1ohnhze",
+    "type": "article",
+    "title": "Raiders QB Mendoza now has path to rookie of year, other lessons learned from 5th start",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-23T02:58:01.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-qb-mendoza-now-has-path-to-rookie-of-year-other-lessons-learned-from-5th-start-3930463/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "raiders-podcast-network-1yi6cxo",
+    "type": "podcast",
+    "title": "Raiders are showing progress ahead of Titans matchup",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-12-23T02:30:00.000Z",
+    "url": "https://omny.fm/shows/raiders-weekly/rw-wk16-12222026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
     "id": "silver-and-black-pride-mnxba4",
     "type": "article",
     "title": "Wide receivers dominate Las Vegas Raiders’ discussion in Week 16 NFL Power Rankings",
@@ -70,16 +90,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-135ig3n",
-    "type": "article",
-    "title": "Rookie’s stock soaring after another elite performance for Las Vegas Raiders",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-22T14:00:15.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/rookies-stock-soaring-after-another-elite-performance-for-las-vegas-raiders-3930150/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "locked-on-raiders-p67331",
     "type": "podcast",
     "title": "After 15 weeks the Raiders are now officially eliminated",
@@ -88,16 +98,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "review-journal-15yfs6u",
-    "type": "article",
-    "title": "Raiders eliminated from playoff contention as Patriots upset Chiefs",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-22T04:52:53.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-eliminated-from-playoffs-as-patriots-upset-chiefs-3930029/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-1u75b0k",
