@@ -1,5 +1,15 @@
 [
   {
+    "id": "locked-on-raiders-105x8kw",
+    "type": "podcast",
+    "title": "Raiders vs Titans Week 16 Preview",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-12-24T08:05:00.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
+  },
+  {
     "id": "silver-and-black-pride-bjtwks",
     "type": "article",
     "title": "No playoffs doesn’t mean the season is over",
@@ -48,16 +58,6 @@
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149920/raiders-news-aidan-oconnell-contract-extension-tbackupo-quarterback",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "review-journal-1y9dr8o",
-    "type": "article",
-    "title": "Raiders sign Fernando Mendoza’s backup to 3-year contract extension",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-23T20:08:40.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-sign-quarterback-to-3-year-contract-extension-3930790/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-115iibt",
@@ -450,16 +450,6 @@
     "sourceId": "locked-on-raiders"
   },
   {
-    "id": "locked-on-raiders-1o06cuf",
-    "type": "podcast",
-    "title": "RAIDERS SQUAD SHOW: RAIDERS vs BRONCOS RECAP| Fernando MENDOZA'S Growth & Defensive STRUGGLES",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-11-24T16:14:11.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
-  },
-  {
     "id": "raiders-podcast-network-125vrpy",
     "type": "podcast",
     "title": "Fernando Mendoza looks to build on first start in divisional clash with Broncos",
@@ -596,6 +586,16 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-02T21:30:00.000Z",
     "url": "https://omny.fm/shows/raiders-weekly/rw-trailer-jt-09022026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-q3cded",
+    "type": "podcast",
+    "title": "Instant reactions to the Raiders’ initial 53-man roster",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-30T23:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-08302026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
