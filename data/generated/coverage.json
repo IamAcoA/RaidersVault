@@ -1,5 +1,85 @@
 [
   {
+    "id": "silver-and-black-pride-19lncrh",
+    "type": "article",
+    "title": "Las Vegas Raiders-Tennessee Titans live updates",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-27T21:18:34.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/148412/las-vegas-raiders-tennessee-titans-live-updates-week-16",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-vf1ld7",
+    "type": "article",
+    "title": "Las Vegas Raiders discussion: Week 16 live chat during Titans game",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-27T20:18:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-discussion/137256/raiders-titans-week-16-life-discussion",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "review-journal-127xb3u",
+    "type": "article",
+    "title": "Raiders to be without defensive star, two other starters against Titans",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-27T20:10:37.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-to-be-without-defensive-star-two-other-starters-against-titans-3931799/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-9zx70y",
+    "type": "article",
+    "title": "Raiders-Titans inactives: Maxx Crosby is out",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-27T19:43:06.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/150088/raiders-titans-inactives-maxx-crosby-not-playing",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "review-journal-brwl56",
+    "type": "article",
+    "title": "How to watch Raiders vs Titans today? Time, TV channel for Sunday’s game",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-27T17:30:20.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/how-to-watch-raiders-vs-titans-today-time-tv-channel-for-sundays-game-3931791/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "review-journal-fdfpvp",
+    "type": "article",
+    "title": "LIVE UPDATES: Jeanty TD increases Raiders’ lead over Titans in 2nd quarter",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-27T17:00:20.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/live-updates-raiders-host-titans-in-final-home-game-of-the-season-3931787/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-1wwxfyh",
+    "type": "article",
+    "title": "Raiders vs. Titans: How to watch, TV schedule, streaming and more",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-27T15:22:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/137937/raiders-vs-titans-how-watch-tv-schedule",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-1x439rj",
+    "type": "article",
+    "title": "Raiders News: Raiders elevate Brandon Cleveland and Azeez Olujari",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-27T14:59:55.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/150122/raiders-news-raiders-elevate-brandon-cleveland-azeez-olujari",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "silver-and-black-pride-1bh8ttx",
     "type": "article",
     "title": "Raider Nation has a big boost in confidence before Week 16",
@@ -30,26 +110,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-1vsna9k",
-    "type": "article",
-    "title": "Raiders vs. Titans preview: QB battle of No. 1 overall NFL draft picks",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-26T15:24:43.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-vs-titans-preview-qb-battle-of-no-1-overall-nfl-draft-picks-3931597/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-1s9anh",
-    "type": "article",
-    "title": "Why the Raiders hired an Army veteran to lead Fernando Mendoza",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-26T15:20:18.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/why-the-raiders-hired-an-army-veteran-to-lead-fernando-mendoza-3931589/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-dzaxy4",
     "type": "article",
     "title": "Raiders-Titans predictions",
@@ -70,26 +130,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "silver-and-black-pride-srcn20",
-    "type": "article",
-    "title": "Raiders wide receivers snap and production Week 15 review",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-25T18:09:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149690/raiders-wide-receivers-snap-production-week-15-review",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-rhn4g2",
-    "type": "article",
-    "title": "Raiders-Titans Week 16: 5 things to watch",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-25T16:01:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149563/raiders-titans-week-16-preview",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
     "id": "locked-on-raiders-1s89dfj",
     "type": "podcast",
     "title": "Raiders looking to give Raider Nation some X-Mas Cheer",
@@ -98,36 +138,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "silver-and-black-pride-2fgct8",
-    "type": "article",
-    "title": "Kubiak takes ownership of Raiders struggles with 3 games left to show improvement",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-24T22:42:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-coaching-staff/149713/raiders-2026-klint-kubiak-offnese",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-19s3qlp",
-    "type": "article",
-    "title": "NFL predictions: 2 young, promising teams face off in Week 16 Las Vegas Raiders-Tennessee Titans matchup",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-24T21:34:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/149694/raiders-vs-titans-predictions-week-16-picks",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-14wa9hf",
-    "type": "article",
-    "title": "DJ Glaze needs bounce-back performance in Las Vegas Raiders’ Week 16 key matchups vs. Tennessee Titans",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-24T21:02:06.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149879/raiders-titans-week-16-preview-key-matchups-dj-glaze",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
   },
   {
     "id": "locked-on-raiders-e65o1a",
@@ -586,16 +596,6 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-02T21:30:00.000Z",
     "url": "https://omny.fm/shows/raiders-weekly/rw-trailer-jt-09022026-mp3",
-    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
-    "sourceId": "raiders-podcast-network"
-  },
-  {
-    "id": "raiders-podcast-network-q3cded",
-    "type": "podcast",
-    "title": "Instant reactions to the Raiders’ initial 53-man roster",
-    "publisher": "Raiders Podcast Network",
-    "publishedAt": "2026-08-30T23:00:00.000Z",
-    "url": "https://omny.fm/shows/upon-further-review-3/ufr-08302026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
