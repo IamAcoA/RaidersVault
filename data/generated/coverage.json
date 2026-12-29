@@ -1,5 +1,15 @@
 [
   {
+    "id": "review-journal-16omlsg",
+    "type": "article",
+    "title": "Klint Kubiak, Raiders staff ‘continue to learn’ when to challenge plays",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-29T01:08:23.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/klint-kubiak-raiders-staff-continue-to-learn-when-to-challenge-plays-3932315/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
     "id": "silver-and-black-pride-gbxlfg",
     "type": "article",
     "title": "Daniel Carlson’s missed field goal helps Las Vegas Raiders in 2027 NFL Draft",
@@ -70,36 +80,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-1vy2eu3",
-    "type": "article",
-    "title": "Ashton Jeanty sparks Raiders vs. Titans with another 100-yard rushing game",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-28T14:01:49.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/ashton-jeanty-sparks-raiders-vs-titans-with-another-100-yard-rushing-game-3932081/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-1a7ffy0",
-    "type": "article",
-    "title": "Graney: The Raiders — and Rob Leonard — need more of this defense",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-28T14:01:26.000Z",
-    "url": "https://www.reviewjournal.com/sports/sports-columns/ed-graney/graney-the-raiders-and-rob-leonard-need-more-of-this-defense-3932071/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-crrixn",
-    "type": "article",
-    "title": "He couldn’t fly due to a disability. His wife drove them 1,200 miles to see the Raiders",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-28T14:00:22.000Z",
-    "url": "https://www.reviewjournal.com/local/local-las-vegas/he-couldnt-fly-due-to-a-disability-his-wife-drove-them-1200-miles-to-see-the-raiders-3932052/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "locked-on-raiders-1ix9op6",
     "type": "podcast",
     "title": "Raiders close Allegiant in 2026 with a must needed Win",
@@ -108,36 +88,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "review-journal-10ew4zc",
-    "type": "article",
-    "title": "Vegas Sports Sunday: What went well in Raiders win over Titans",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-28T04:00:25.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/vegas-sports-sunday-what-went-well-in-raiders-win-over-titans-3931999/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-o75xdz",
-    "type": "article",
-    "title": "‘Like a dream’: Raiders rookie DBs, best friends, thrive together in win",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-28T03:28:19.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/like-a-dream-raiders-rookie-dbs-best-friends-thrive-together-in-win-3931983/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
-    "id": "review-journal-1jymfpd",
-    "type": "article",
-    "title": "Klint Kubiak’s decision, Fernando Mendoza’s poise help Raiders finish Titans",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-28T03:02:08.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/klint-kubiaks-decision-fernando-mendozas-poise-help-raiders-finish-titans-3931968/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-89dcst",
@@ -596,6 +546,56 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-16T20:00:00.000Z",
     "url": "https://omny.fm/shows/raiders-weekly/rw-wk02-audio-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-14gmcyl",
+    "type": "podcast",
+    "title": "Offseason recap, numbers to know and slowing the Dolphins’ run game",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-10T00:00:00.000Z",
+    "url": "https://omny.fm/shows/raiders-weekly/rw-week1-09092026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-1ec398j",
+    "type": "podcast",
+    "title": "Update on Upon Further Review",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-04T21:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-sendoff-09042026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-h62a0w",
+    "type": "podcast",
+    "title": "Roster deep dive ahead of Week 1",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-04T20:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-09042026-final-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-2hf3fr",
+    "type": "podcast",
+    "title": "Introducing ‘Raiders Weekly’ | Trailer",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-02T21:30:00.000Z",
+    "url": "https://omny.fm/shows/raiders-weekly/rw-trailer-jt-09022026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-q3cded",
+    "type": "podcast",
+    "title": "Instant reactions to the Raiders’ initial 53-man roster",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-30T23:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-08302026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
