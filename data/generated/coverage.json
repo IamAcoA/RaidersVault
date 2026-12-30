@@ -1,5 +1,55 @@
 [
   {
+    "id": "silver-and-black-pride-1svoaur",
+    "type": "article",
+    "title": "Michael Mayer’s season is over",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-30T00:50:56.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/150511/raiders-news-michael-mayer-injured-reserve",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "review-journal-uirtdq",
+    "type": "article",
+    "title": "Raiders place two starters on injured reserve, ending their seasons",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2026-12-30T00:20:20.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/raiders-place-two-starters-on-injured-reserve-ending-their-seasons-3932757/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "silver-and-black-pride-1vyif6z",
+    "type": "article",
+    "title": "Dalton Johnson provides major spark for Las Vegas Raiders in Week 16 win over Tennessee Titans",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-29T22:35:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/150350/raiders-week-16-titans-dalton-johnson-film-breakdown",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-1ij02ku",
+    "type": "article",
+    "title": "Raiders Reacts Week 17",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-29T21:39:09.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-odds/150367/raiders-reacts-week-17",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
+    "id": "silver-and-black-pride-1qqfh43",
+    "type": "article",
+    "title": "Fernando Mendoza, Las Vegas Raiders’ young core fueling offseason optimism in Week 17 NFL Power Rankings",
+    "publisher": "Silver And Black Pride",
+    "publishedAt": "2026-12-29T20:08:00.000Z",
+    "url": "https://www.silverandblackpride.com/las-vegas-raiders-power-rankings/150426/raiders-nfl-power-rankings-week-17-fernando-mendoza-offseason",
+    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
+    "sourceId": "silver-and-black-pride"
+  },
+  {
     "id": "silver-and-black-pride-1e3f58x",
     "type": "article",
     "title": "Raiders Pro Bowl preview",
@@ -50,16 +100,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-12s073j",
-    "type": "article",
-    "title": "Stock up, stock down: Raiders run game taking off late in season",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-29T14:00:06.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/stock-up-stock-down-raiders-run-game-taking-off-late-in-season-3932491/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "locked-on-raiders-1bt1gqb",
     "type": "podcast",
     "title": "Raiders 2026 Draft Class most productive in a very long time",
@@ -68,16 +108,6 @@
     "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
     "description": "Latest episode from Locked On Raiders. Listen at the original source.",
     "sourceId": "locked-on-raiders"
-  },
-  {
-    "id": "review-journal-16omlsg",
-    "type": "article",
-    "title": "Klint Kubiak, Raiders staff ‘continue to learn’ when to challenge plays",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-29T01:08:23.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/klint-kubiak-raiders-staff-continue-to-learn-when-to-challenge-plays-3932315/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-gbxlfg",
@@ -96,46 +126,6 @@
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-12-28T20:29:24.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/150371/raiders-news-tyler-linderbaum-season-ending-surgery",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-1hjfisw",
-    "type": "article",
-    "title": "Adam Butler, Las Vegas Raiders’ defense step up in Week 16 win over Tennessee Titans",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-28T20:01:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/150320/raiders-week-16-titans-winners-losers-defense",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-x238vo",
-    "type": "article",
-    "title": "Klint Kubiak doesn’t roll snake eyes this time as Raiders drop Titans 16-10",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-28T18:00:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/150241/raiders-2026-week-16-titans-game-review",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-13m5wnn",
-    "type": "article",
-    "title": "Raiders Week 17: Meet the Cardinals",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-28T16:04:00.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-game-information/138274/raiders-week-17-cardinals-preview",
-    "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
-    "sourceId": "silver-and-black-pride"
-  },
-  {
-    "id": "silver-and-black-pride-7v99s6",
-    "type": "article",
-    "title": "Raiders News: Week 16 AFC West roundup, Kansas City Chiefs close gap on Denver Broncos",
-    "publisher": "Silver And Black Pride",
-    "publishedAt": "2026-12-28T14:25:05.000Z",
-    "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/150261/raiders-news-week-16-afc-west-broncos-chargers-chiefs",
     "description": "Current Raiders coverage from Silver And Black Pride. Read the full story at the original publisher.",
     "sourceId": "silver-and-black-pride"
   },
@@ -596,6 +586,16 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-08-30T23:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-08302026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-1ueekx6",
+    "type": "podcast",
+    "title": "Caleb Rogers upped his standard",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-08-26T01:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-rogers-08252026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
