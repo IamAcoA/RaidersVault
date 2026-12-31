@@ -1,8 +1,18 @@
 [
   {
-    "id": "silver-and-black-pride-1pam7wh",
+    "id": "locked-on-raiders-1mzbvj1",
+    "type": "podcast",
+    "title": "Raiders vs Cardinals week 17 Preview",
+    "publisher": "Locked On Raiders",
+    "publishedAt": "2026-12-31T08:05:00.000Z",
+    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
+    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
+    "sourceId": "locked-on-raiders"
+  },
+  {
+    "id": "silver-and-black-pride-1ci8mse",
     "type": "article",
-    "title": "Brock Bowers, 5 Las Vegas Raiders make 2027 Pro Bowl",
+    "title": "Brock Bowers among 5 Las Vegas Raiders to make 2027 Pro Bowl",
     "publisher": "Silver And Black Pride",
     "publishedAt": "2026-12-31T03:24:05.000Z",
     "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/150630/las-vegas-raiders-2027-pro-bowl-roster-brock-bowers-maxx-crosby-connor-heyward-aj-cole-dylan-laube",
@@ -50,16 +60,6 @@
     "sourceId": "silver-and-black-pride"
   },
   {
-    "id": "review-journal-oc57qt",
-    "type": "article",
-    "title": "Raiders’ Fernando Mendoza says he’s praying for a ‘free Cuba’ amid US strike",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-30T19:42:08.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-fernando-mendoza-says-hes-praying-for-a-free-cuba-amid-us-strike-3933148/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
-  },
-  {
     "id": "silver-and-black-pride-166jiqa",
     "type": "article",
     "title": "Maxx Crosby not practicing Wednesday",
@@ -78,16 +78,6 @@
     "url": "https://omny.fm/shows/raiders-weekly/rw-wk17-audio-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
-  },
-  {
-    "id": "review-journal-1e9fn7",
-    "type": "article",
-    "title": "Raiders quarterback discusses Week 17 matchup vs. Cardinals",
-    "publisher": "Las Vegas Review-Journal",
-    "publishedAt": "2026-12-30T18:50:53.000Z",
-    "url": "https://www.reviewjournal.com/sports/raiders/raiders-coach-quarterback-discuss-week-17-matchup-vs-cardinals-watch-3933118/",
-    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
-    "sourceId": "review-journal"
   },
   {
     "id": "silver-and-black-pride-1g609qm",
@@ -470,16 +460,6 @@
     "sourceId": "locked-on-raiders"
   },
   {
-    "id": "locked-on-raiders-1oxgqs0",
-    "type": "podcast",
-    "title": "Fernando Mendoza checking all the QB intangibles boxes",
-    "publisher": "Locked On Raiders",
-    "publishedAt": "2026-12-01T08:05:00.000Z",
-    "url": "https://lockedonpodcasts.com/podcasts/locked-on-raiders/",
-    "description": "Latest episode from Locked On Raiders. Listen at the original source.",
-    "sourceId": "locked-on-raiders"
-  },
-  {
     "id": "raiders-podcast-network-125vrpy",
     "type": "podcast",
     "title": "Fernando Mendoza looks to build on first start in divisional clash with Broncos",
@@ -596,6 +576,26 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-04T21:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-sendoff-09042026-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-h62a0w",
+    "type": "podcast",
+    "title": "Roster deep dive ahead of Week 1",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-04T20:00:00.000Z",
+    "url": "https://omny.fm/shows/upon-further-review-3/ufr-09042026-final-mp3",
+    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
+    "sourceId": "raiders-podcast-network"
+  },
+  {
+    "id": "raiders-podcast-network-2hf3fr",
+    "type": "podcast",
+    "title": "Introducing ‘Raiders Weekly’ | Trailer",
+    "publisher": "Raiders Podcast Network",
+    "publishedAt": "2026-09-02T21:30:00.000Z",
+    "url": "https://omny.fm/shows/raiders-weekly/rw-trailer-jt-09022026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
