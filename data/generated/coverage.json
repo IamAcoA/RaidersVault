@@ -1,5 +1,35 @@
 [
   {
+    "id": "review-journal-pwodts",
+    "type": "article",
+    "title": "LETTER: Allegiant Stadium investment pays off",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2027-01-01T05:01:50.000Z",
+    "url": "https://www.reviewjournal.com/opinion/letters/letter-allegiant-stadium-investment-pays-off-3933859/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "review-journal-r2io1q",
+    "type": "article",
+    "title": "‘Everyone is shocked’: Raiders react to stunning Pro Bowl announcements",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2027-01-01T03:15:57.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/everyone-is-shocked-raiders-react-to-stunning-pro-bowl-announcements-3933782/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
+    "id": "review-journal-1xkts6e",
+    "type": "article",
+    "title": "Rob Leonard, Raiders defense find validation they weren’t even seeking",
+    "publisher": "Las Vegas Review-Journal",
+    "publishedAt": "2027-01-01T01:10:07.000Z",
+    "url": "https://www.reviewjournal.com/sports/raiders/rob-leonard-raiders-defense-find-validation-they-werent-even-seeking-3933689/",
+    "description": "Current Raiders coverage from Las Vegas Review-Journal. Read the full story at the original publisher.",
+    "sourceId": "review-journal"
+  },
+  {
     "id": "silver-and-black-pride-3b0upz",
     "type": "article",
     "title": "Nakobe has long been the Dean of the Raiders defense at middle linebacker",
@@ -566,36 +596,6 @@
     "publisher": "Raiders Podcast Network",
     "publishedAt": "2026-09-04T20:00:00.000Z",
     "url": "https://omny.fm/shows/upon-further-review-3/ufr-09042026-final-mp3",
-    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
-    "sourceId": "raiders-podcast-network"
-  },
-  {
-    "id": "raiders-podcast-network-2hf3fr",
-    "type": "podcast",
-    "title": "Introducing ‘Raiders Weekly’ | Trailer",
-    "publisher": "Raiders Podcast Network",
-    "publishedAt": "2026-09-02T21:30:00.000Z",
-    "url": "https://omny.fm/shows/raiders-weekly/rw-trailer-jt-09022026-mp3",
-    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
-    "sourceId": "raiders-podcast-network"
-  },
-  {
-    "id": "raiders-podcast-network-q3cded",
-    "type": "podcast",
-    "title": "Instant reactions to the Raiders’ initial 53-man roster",
-    "publisher": "Raiders Podcast Network",
-    "publishedAt": "2026-08-30T23:00:00.000Z",
-    "url": "https://omny.fm/shows/upon-further-review-3/ufr-08302026-mp3",
-    "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
-    "sourceId": "raiders-podcast-network"
-  },
-  {
-    "id": "raiders-podcast-network-1ueekx6",
-    "type": "podcast",
-    "title": "Caleb Rogers upped his standard",
-    "publisher": "Raiders Podcast Network",
-    "publishedAt": "2026-08-26T01:00:00.000Z",
-    "url": "https://omny.fm/shows/upon-further-review-3/ufr-rogers-08252026-mp3",
     "description": "Latest episode from Raiders Podcast Network. Listen at the original source.",
     "sourceId": "raiders-podcast-network"
   }
